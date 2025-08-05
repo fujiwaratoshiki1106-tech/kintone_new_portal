@@ -1,0 +1,27 @@
+.dashboard {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.card.highlight {
+  background: linear-gradient(to right, #e0f7fa, #e8f5e9);
+}
+.card.links a {
+  display: block;
+  margin-top: 8px;
+  text-decoration: none;
+  color: #0073aa;
+  font-weight: bold;
+}
+.card.links i {
+  margin-right: 8px;
+}
